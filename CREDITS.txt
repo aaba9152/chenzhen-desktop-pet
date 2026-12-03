@@ -30,3 +30,5 @@ Copyright (c) 2021 Hendrik Schröter
 官方二进制 SHA-256：4601e7f4e4c03e59a4c5b5000216ef3add3e808799cfccd95e14e83ea4611081。
 
 牛肉筷子和咖啡水滴动画素材：使用 OpenAI imagegen 生成，参考项目已有卡通道具风格。
+
+金色短发人像：根据用户提供的照片使用 OpenAI imagegen 抠除背景并裁剪。

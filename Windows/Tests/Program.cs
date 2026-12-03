@@ -55,7 +55,7 @@ Directory.Delete(folder, true);
 var clips = JsonSerializer.Deserialize<Clip[]>(File.ReadAllText(Path.Combine(root, "Assets/clips.json")))!;
 Check(clips.Length == 6 && clips.Select(c => c.id).SequenceEqual(ids), "six shared clips in requested order");
 var portraits = JsonSerializer.Deserialize<Portrait[]>(File.ReadAllText(Path.Combine(root, "Assets/portraits.json")))!;
-Check(portraits.Length == 3 && portraits.Select(p => p.id).Distinct().Count() == 3 && portraits.All(p => p.mouth.Length == 2 && p.head.Length == 2 && p.mouth.Concat(p.head).All(x => x >= 0 && x <= 1)), "three portraits with normalized animation anchors");
+Check(portraits.Length == 4 && portraits.Select(p => p.id).Distinct().Count() == 4 && portraits.All(p => p.mouth.Length == 2 && p.head.Length == 2 && p.mouth.Concat(p.head).All(x => x >= 0 && x <= 1)), "four portraits with normalized animation anchors");
 foreach(var c in clips)
 {
     var pcm=PcmClip.Decode(File.ReadAllBytes(Path.Combine(root,"Assets/Clips",c.file)));
@@ -75,7 +75,7 @@ Check(FeedingReply.Select("coffee", null, 2) == 2 && FeedingReply.Select("soda",
 var library = JsonSerializer.Deserialize<ActionLibrary>(File.ReadAllText(Path.Combine(root,"Assets/actions.json")))!;
 library.Validate();
 Check(library.actions.First(a => a.id == "noodles").icon == "beef" && library.actions.First(a => a.id == "noodles").layers.Select(l => l.sprite).SequenceEqual(new[] { "beef", "chopsticks-beef" }), "beef action has chopsticks");
-Check(portraits.Select(p => p.name).SequenceEqual(new[] { "黄色长发", "黑色长发", "短发" }), "requested portrait menu labels");
+Check(portraits.Select(p => p.name).SequenceEqual(new[] { "黄色长发", "黑色长发", "短发", "金色短发" }), "requested portrait menu labels");
 var beefAction = library.actions.First(a => a.id == "noodles");
 var coffeeAction = library.actions.First(a => a.id == "coffee");
 var testAvatar = new SceneRect(8,114,244,218);
@@ -138,6 +138,6 @@ if (args.Length > 1)
         Check(SHA256.HashData(actual).SequenceEqual(SHA256.HashData(File.ReadAllBytes(Path.Combine(root, path)))), "embedded asset hash " + name);
         checkedResources++;
     }
-    Check(checkedResources == 24, "all twenty-four expected embedded assets present");
+    Check(checkedResources == 25, "all twenty-five expected embedded assets present");
 }
 Console.WriteLine("PASS all Windows core/asset checks");

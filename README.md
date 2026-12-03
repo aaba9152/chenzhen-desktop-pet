@@ -25,13 +25,13 @@
 
 默认人物宽度为 260、音量为 50%，位置在屏幕右下角。大小、音量、位置和人像选择会自动保存。Windows 可从系统托盘打开菜单，macOS 可从菜单栏打开菜单。完整操作见 [Windows 使用说明](Windows/使用说明.txt)和 [macOS 使用说明](使用说明.txt)。
 
-### 三种人像
+### 四种人像
 
 右键人物，在“更换人像”中选择：
 
-| 黄色长发 | 黑色长发 | 短发 |
-| --- | --- | --- |
-| <img src="Assets/Portraits/portrait-near.png" width="150" alt="黄色长发人像"> | <img src="Assets/Portraits/portrait-smile.png" width="150" alt="黑色长发人像"> | <img src="Assets/face.png" width="150" alt="短发人像"> |
+| 黄色长发 | 黑色长发 | 短发 | 金色短发 |
+| --- | --- | --- | --- |
+| <img src="Assets/Portraits/portrait-near.png" width="150" alt="黄色长发人像"> | <img src="Assets/Portraits/portrait-smile.png" width="150" alt="黑色长发人像"> | <img src="Assets/face.png" width="150" alt="短发人像"> | <img src="Assets/Portraits/portrait-blond.png" width="150" alt="金色短发人像"> |
 
 ### 四种卡通互动
 
