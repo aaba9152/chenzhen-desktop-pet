@@ -1,0 +1,16 @@
+{
+  "macos": {
+    "build": "passed",
+    "self_test": "passed",
+    "portrait_menu_and_feeding": "passed on local Mac using same assets",
+    "distribution_signature": "passed"
+  },
+  "windows": {
+    "cross_compile": "passed",
+    "core_and_embedded_assets": "passed",
+    "native_ui_and_audio": "not tested"
+  },
+  "distribution": {
+    "zip_integrity": "passed"
+  }
+}

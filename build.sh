@@ -7,7 +7,7 @@ EXECUTABLE="ChenzhenPet"
 FINAL_BUNDLE="build/$APP_NAME.app"
 # Sign before using the .app suffix: synced filesystems may attach Finder metadata.
 BUNDLE="tmp/app-bundle"
-VERSION="1.3.4"
+VERSION="1.3.5"
 PACKAGE=0
 SELF_TEST=1
 for arg in "$@"; do
@@ -44,7 +44,7 @@ cat > "$BUNDLE/Contents/Info.plist" <<PLIST
 <key>CFBundleDisplayName</key><string>$APP_NAME</string>
 <key>CFBundlePackageType</key><string>APPL</string>
 <key>CFBundleShortVersionString</key><string>$VERSION</string>
-<key>CFBundleVersion</key><string>13</string>
+<key>CFBundleVersion</key><string>14</string>
 <key>LSMinimumSystemVersion</key><string>14.0</string>
 <key>LSUIElement</key><true/>
 <key>NSHighResolutionCapable</key><true/>

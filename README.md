@@ -6,14 +6,14 @@
 
 ## 下载与安装
 
-当前发布版本为 **1.3.4**。从 [发布页面](https://github.com/aaba9152/chenzhen-desktop-pet/releases/tag/v1.3.4) 下载对应系统的成品。
+当前发布版本为 **1.3.5**。从 [发布页面](https://github.com/aaba9152/chenzhen-desktop-pet/releases/tag/v1.3.5) 下载对应系统的成品。
 
 | 系统 | 下载 | 安装 |
 | --- | --- | --- |
-| Windows 10/11 x64 | [Windows ZIP](https://github.com/aaba9152/chenzhen-desktop-pet/releases/download/v1.3.4/ChenzhenPet-Windows-x64-1.3.4.zip) | 解压后双击 `ChenzhenPet.exe`。运行环境已包含在程序中。 |
-| macOS 14+ Apple Silicon | [macOS DMG](https://github.com/aaba9152/chenzhen-desktop-pet/releases/download/v1.3.4/ChenzhenPet-1.3.4.dmg) | 打开 DMG，将“陈震桌宠”拖到“应用程序”，再从“应用程序”启动。 |
+| Windows 10/11 x64 | [Windows ZIP](https://github.com/aaba9152/chenzhen-desktop-pet/releases/download/v1.3.5/ChenzhenPet-Windows-x64-1.3.5.zip) | 解压后双击 `ChenzhenPet.exe`。运行环境已包含在程序中。 |
+| macOS 14+ Apple Silicon | [macOS DMG](https://github.com/aaba9152/chenzhen-desktop-pet/releases/download/v1.3.5/ChenzhenPet-1.3.5.dmg) | 打开 DMG，将“陈震桌宠”拖到“应用程序”，再从“应用程序”启动。 |
 
-[macOS 首次打开教程](docs/macos-install.md)包含系统提示的图文步骤。安装包的 SHA-256 见 [校验清单](https://github.com/aaba9152/chenzhen-desktop-pet/releases/download/v1.3.4/SHA256SUMS-1.3.4.txt)。Windows 程序没有商业代码签名证书；macOS 应用采用本地签名，尚未经过 Apple 公证。
+[macOS 首次打开教程](docs/macos-install.md)包含系统提示的图文步骤。安装包的 SHA-256 见 [校验清单](https://github.com/aaba9152/chenzhen-desktop-pet/releases/download/v1.3.5/SHA256SUMS-1.3.5.txt)。Windows 程序没有商业代码签名证书；macOS 应用采用本地签名，尚未经过 Apple 公证。
 
 ## 操作
 
@@ -79,7 +79,7 @@
 
 ## 验证状态
 
-1.3.4 已完成 macOS 构建、自检、签名和 DMG 校验；Windows 已在原生运行器上完成构建、核心逻辑、嵌入资源检查和 ZIP 打包，详见 [验证记录](verification/1.3.4-test.json)。两平台的桌面交互和扬声器输出仍待实机检查。
+1.3.5 已完成 macOS 构建、自检、本机人像与投喂位置检查；Windows 已在 Mac 上交叉编译并通过核心逻辑及嵌入资源检查。Windows 真机界面及音频输出尚未验证。
 
 ## 许可与素材
 

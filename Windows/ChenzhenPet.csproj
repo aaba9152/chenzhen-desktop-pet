@@ -9,7 +9,7 @@
     <!-- WPF owns DPI through the manifest; Windows Forms is only used for the tray. -->
     <NoWarn>$(NoWarn);WFO0003</NoWarn>
     <AssemblyName>ChenzhenPet</AssemblyName>
-    <Version>1.3.4</Version>
+    <Version>1.3.5</Version>
     <Product>陈震桌宠</Product>
     <Company>ChenzhenPet contributors</Company>
     <ApplicationManifest>app.manifest</ApplicationManifest>

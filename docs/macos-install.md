@@ -4,7 +4,7 @@
 
 ## 1. 下载并安装
 
-1. 打开 [最新发布页面](https://github.com/aaba9152/chenzhen-desktop-pet/releases/latest)，下载 `ChenzhenPet-1.3.4.dmg`。
+1. 打开 [最新发布页面](https://github.com/aaba9152/chenzhen-desktop-pet/releases/latest)，下载 `ChenzhenPet-1.3.5.dmg`。
 2. 双击下载的 DMG。在打开的安装窗口里，将“陈震桌宠”图标拖到“应用程序”。
 3. 在访达的“应用程序”中打开“陈震桌宠”。
 
@@ -25,7 +25,7 @@
 
 ## 3. 验证下载文件（可选）
 
-发布页面的 `SHA256SUMS-1.3.4.txt` 包含安装包的 SHA-256 校验值。打开“终端”，输入 `shasum -a 256 `（末尾留一个空格），将下载的 DMG 拖进终端窗口，再按回车；将输出的校验值与清单中的 DMG 对应值比较，一致后再打开。
+发布页面的 `SHA256SUMS-1.3.5.txt` 包含安装包的 SHA-256 校验值。打开“终端”，输入 `shasum -a 256 `（末尾留一个空格），将下载的 DMG 拖进终端窗口，再按回车；将输出的校验值与清单中的 DMG 对应值比较，一致后再打开。
 
 ## 4. 更新或退出
 

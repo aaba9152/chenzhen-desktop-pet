@@ -266,7 +266,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             restorePosition(); panel.orderFrontRegardless()
             status = NSStatusBar.system.statusItem(withLength: NSStatusItem.variableLength)
             status.button?.title = "陈震"
-            status.button?.toolTip = "陈震桌宠 1.3.4 · 点击打开设置"
+            status.button?.toolTip = "陈震桌宠 1.3.5 · 点击打开设置"
             status.button?.target = self; status.button?.action = #selector(openStatusMenu)
             NotificationCenter.default.addObserver(self, selector: #selector(screenChanged), name: NSApplication.didChangeScreenParametersNotification, object: nil)
             if selfTest { Task { @MainActor in await runSelfTest() } }
@@ -342,7 +342,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     }
     func makeMenu() -> NSMenu {
         let menu = NSMenu(); menu.autoenablesItems = false
-        let title = item("陈震桌宠 1.3.4 · \(clips.count) 句原声", nil); title.isEnabled = false; menu.addItem(title); menu.addItem(.separator())
+        let title = item("陈震桌宠 1.3.5 · \(clips.count) 句原声", nil); title.isEnabled = false; menu.addItem(title); menu.addItem(.separator())
         let choose = item("挑一句", nil), choices = NSMenu()
         for clip in clips { choices.addItem(item(clip.label, #selector(chooseClip(_:)), tag: clip.id)) }
         choose.submenu = choices; menu.addItem(choose)

@@ -1,6 +1,6 @@
 $ErrorActionPreference = 'Stop'
 Set-Location (Split-Path $PSScriptRoot -Parent)
-$version = '1.3.4'
+$version = '1.3.5'
 dotnet publish Windows/ChenzhenPet.csproj -c Release -r win-x64 --self-contained true -o build/windows-x64 --disable-build-servers
 if ($LASTEXITCODE -ne 0) { throw 'Windows publish failed' }
 dotnet run --project Windows/Tests/CoreTests.csproj -c Release -- "$PWD" "$PWD/Windows/bin/Release/net10.0-windows/win-x64/ChenzhenPet.dll"
